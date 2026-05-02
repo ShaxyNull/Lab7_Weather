@@ -1,7 +1,10 @@
 ﻿#include <iostream>
+#include "JsonService.h"
+#include <locale>
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    JsonService js;
+    Weather w = js.getWeather("weather.json");
 }
 
